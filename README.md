@@ -359,6 +359,10 @@ This application was developed as an academic group project for the Laravel mult
 
 It is an independent educational project and is not an official website of the Philippine Department of Tourism or any government agency.
 
+## Video Demo
+
+Google Drive Link: https://drive.google.com/drive/folders/1VGijNkQjKhaD3a11Mf_vEnsxutT_xZZw?fbclid=IwY2xjawVzycdleHRuA2FlbQIxMABwZG9mAWJyaWQRMXNBSUs4RkJLR3Y4VTM5WFhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfqrT-DAw3ZIT5xybE8jCawVMPiptVVWwngJRLOMFSO0Dg-Fa1KjyKOzUULb0_aem_da2mIpbSEcC0XSwtgmdXcA
+
 ---
 
 ## Lakbay Pilipinas 🇵🇭

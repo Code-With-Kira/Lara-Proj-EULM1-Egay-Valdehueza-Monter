@@ -1,8 +1,6 @@
 *.log
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 /.codex
 /.cursor/
@@ -21,3 +19,4 @@ Homestead.yaml
 Thumbs.db
 
 /node_modules
+config.bat
